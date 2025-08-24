@@ -1,4 +1,4 @@
-FROM nixos-devcontainer:latest
+FROM docker.io/vpittamp23/nixos-devcontainer:latest
 
 # Set user UID/GID to match host user if needed
 ARG USER_UID=1000

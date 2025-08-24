@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   app:
-    image: nixos-devcontainer:latest
+    image: docker.io/vpittamp23/nixos-devcontainer:latest
     volumes:
       # Use the current directory as workspace
       - .:/workspace:cached

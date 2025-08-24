@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   app:
-    image: backstage-devcontainer:latest
+    image: docker.io/vpittamp23/backstage-devcontainer:latest
     volumes:
       # Use the current directory as workspace
       - .:/workspace:cached
